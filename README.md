@@ -17,7 +17,7 @@ Users post ads, comment, like comments, message each other, and review each othe
 
 ## Diagram
 
-![ER diagram] (structure.png)
+![ER diagram] (structure.png.webp)
 
 ## Tables
 
